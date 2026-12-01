@@ -1,0 +1,20 @@
+[
+  {
+    "messageId": "5377396774",
+    "messageNumber": 1,
+    "recipient": "+27838884567",
+    "messageText": "Where are you? You are late! I have asked you to be on time.",
+    "flag": "Stored",
+    "sender": "Developer",
+    "hash": "53:1:WHERETIME."
+  },
+  {
+    "messageId": "2353434096",
+    "messageNumber": 4,
+    "recipient": "+27838884567",
+    "messageText": "Ok, I am leaving without you.",
+    "flag": "Stored",
+    "sender": "Developer",
+    "hash": "23:4:OK,YOU."
+  }
+]
