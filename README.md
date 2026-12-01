@@ -1,5 +1,5 @@
 # QuickChat Application - Part 3 (PROG5121)
-
+ 
 **Student Name:** Amanda Mshweshwe  
 **Student Number:** ST10277492  
 **Module:** Programming 1A (PROG5121)  
